@@ -1,6 +1,6 @@
 module github.com/serroba/web-demo-go
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/ThreeDotsLabs/watermill v1.5.1
@@ -8,7 +8,7 @@ require (
 	github.com/danielgtaylor/huma/v2 v2.34.1
 	github.com/go-chi/chi/v5 v5.2.3
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.8.0
+	github.com/jackc/pgx/v5 v5.9.1
 	github.com/jaevor/go-nanoid v1.4.0
 	github.com/redis/go-redis/v9 v9.17.2
 	github.com/samber/do v1.6.0
